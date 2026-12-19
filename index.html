@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СТО «У Палыча» — ремонт авто, электрик, сварка и запчасти в Кузнецке</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-row">
+            <div class="logo-block">
+                <a href="#" class="logo">СТО «У ПАЛЫЧА»</a>
+                <span class="city">г. Кузнецк, ул. Октябрьская, 62 (за ТЦ «Экватор»)</span>
+            </div>
+            <nav class="nav">
+                <a href="#price">Услуги и расчёт</a>
+                <a href="#parts">Запчасти по VIN</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="phone-block">
+                <a href="tel:+79273916222" class="phone">+7 (927) 391-62-22</a>
+                <span class="hours">+7 (960) 325-27-52 (MAX) • Пн–Пт 09:00 – 18:00</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <div class="intro-text">
+                <h1>Ремонт мотора, ходовой, электрика, сварка и запчасти на заказ в Кузнецке</h1>
+                <p class="lead">Делаем как для себя — честно, быстро и надёжно. Обслуживаем иномарки и отечественные авто. Масла и фильтры в наличии, а любые запчасти привезём на заказ по самым низким ценам — просто пришлите VIN и сравните.</p>
+                <div class="buttons">
+                    <a href="#price" class="btn btn-red">Посчитать стоимость работ</a>
+                    <a href="#parts" class="btn btn-line">Узнать цену запчастей по VIN</a>
+                </div>
+                <div class="mini-notes">
+                    <span>Ходовая и мотор</span>
+                    <span>•</span>
+                    <span>Электрик и сварка</span>
+                    <span>•</span>
+                    <span>Шиномонтаж</span>
+                    <span>•</span>
+                    <span>Замена масла</span>
+                </div>
+            </div>
+            <div class="intro-photo">
+                <img src="banner.jpg" alt="СТО У Палыча Кузнецк">
+                <p class="caption">СТО «У Палыча» на Октябрьской, 62 (за ТЦ «Экватор»)</p>
+            </div>
+        </section>
+
+        <section id="price" class="block">
+            <div class="block-header">
+                <h2>Основные услуги и предварительный расчёт</h2>
+                <p>Отметьте нужные работы, чтобы прикинуть сумму. Точную смету назовём после осмотра машины.</p>
+            </div>
+
+            <div class="calc-layout">
+                <div class="calc-list">
+                    <div class="car-switch">
+                        <span>Автомобиль:</span>
+                        <label><input type="radio" name="car" value="1" checked> Легковой</label>
+                        <label><input type="radio" name="car" value="1.2"> Кроссовер / внедорожник (+20%)</label>
+                    </div>
+
+                    <label class="row-item">
+                        <input type="checkbox" class="srv" data-price="800">
+                        <span class="name">Замена масла в двигателе и фильтров (TCL, Havens, Lopal в наличии)</span>
+                        <span class="val">800 ₽</span>
+                    </label>
+                    <label class="row-item">
+                        <input type="checkbox" class="srv" data-price="600">
+                        <span class="name">Диагностика ходовой части на подъёмнике</span>
+                        <span class="val">600 ₽</span>
+                    </label>
+                    <label class="row-item">
+                        <input type="checkbox" class="srv" data-price="1400">
+                        <span class="name">Комплексный шиномонтаж (4 колеса: снятие, балансировка, установка)</span>
+                        <span class="val">от 1 400 ₽</span>
+                    </label>
+                    <label class="row-item">
+                        <input type="checkbox" class="srv" data-price="1000">
+                        <span class="name">Компьютерная диагностика и услуги автоэлектрика</span>
+                        <span class="val">от 1 000 ₽</span>
+                    </label>
+                    <label class="row-item">
+                        <input type="checkbox" class="srv" data-price="1500">
+                        <span class="name">Сварочные работы (выхлопная система, пороги, крепления)</span>
+                        <span class="val">от 1 500 ₽</span>
+                    </label>
+                    <label class="row-item">
+                        <input type="checkbox" class="srv" data-price="2500">
+                        <span class="name">Ремонт двигателя и замена ремней / цепей ГРМ</span>
+                        <span class="val">от 2 500 ₽</span>
+                    </label>
+                </div>
+
+                <aside class="calc-summary">
+                    <div class="sum-title">Предварительно за работу:</div>
+                    <div class="sum-number"><span id="totalPrice">0</span> ₽</div>
+                    <p class="sum-text">Нужны запчасти для ремонта? Пришлите VIN-номер в Telegram или MAX — сравните наши цены с магазинами.</p>
+                    <a href="#contacts" class="btn btn-red wide">Отправить VIN на расчёт</a>
+                </aside>
+            </div>
+        </section>
+
+        <section id="parts" class="block">
+            <h2>Запчасти для иномарок и ВАЗ на заказ</h2>
+            <div class="notes-list">
+                <div class="note-row">
+                    <strong>Просто пришлите VIN и сравните цены.</strong>
+                    <span>Работаем напрямую с крупными оптовыми складами — привозим оригинальные детали и проверенные аналоги дешевле розничных автомагазинов.</span>
+                </div>
+                <div class="note-row">
+                    <strong>Всё в одном месте: купили — сразу поставили.</strong>
+                    <span>Не нужно ездить по городу в поисках нужного сальника или рычага. Подберём деталь, привезём в бокс и сразу установим с гарантией на работу.</span>
+                </div>
+                <div class="note-row">
+                    <strong>Делаем как для себя.</strong>
+                    <span>Честно говорим, что требует срочной замены, а что ещё спокойно походит — без навязывания лишнего ремонта.</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="block contacts-area">
+            <div>
+                <h2>Запись на ремонт и заказ запчастей</h2>
+                <p class="address">г. Кузнецк, ул. Октябрьская, 62 (за ТЦ «Экватор»)</p>
+                <p class="schedule">Пн–Пт: 09:00 – 18:00 • Telegram: +7 (927) 391-62-22 • MAX: +7 (960) 325-27-52</p>
+            </div>
+            <div class="contact-links">
+                <a href="https://t.me" target="_blank" class="btn btn-tg">Написать в Telegram</a>
+                <a href="https://max.ru" target="_blank" class="btn btn-max">Написать в MAX</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-row">
+            <span>СТО «У Палыча», г. Кузнецк, ул. Октябрьская, 62</span>
+            <span>+7 (927) 391-62-22</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
